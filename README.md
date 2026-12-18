@@ -1,6 +1,5 @@
 # Real-Time Sign Language Recognition Using Deep Learning and Open-Set Recognition
 
-Final Year / Deep Learning Semester Project · AI335L / CS455L · Instructor: M. Haseeb
 
 A real-time web application that recognises **American Sign Language (ASL) words** from a webcam,
 converts them to **text and speech**, and shows **"Unknown Sign"** when it sees a sign it was never
