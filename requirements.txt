@@ -1,0 +1,26 @@
+# Core data handling
+numpy
+pandas
+
+# Video reading and landmark extraction
+opencv-python
+mediapipe
+
+# Machine learning
+scikit-learn
+torch
+
+# Graphs
+matplotlib
+seaborn
+
+# Progress bars in long loops
+tqdm
+
+# Web app (Week 4)
+gradio
+
+# Text-to-speech (Week 4)
+gTTS
+
+# Exact versions will be pinned in Week 2, after we check what works on Kaggle.

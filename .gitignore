@@ -1,0 +1,38 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Secrets (NEVER commit) ----------
+.env
+kaggle.json
+*.key
+
+# ---------- Large data: these stay on Kaggle ----------
+*.mp4
+*.avi
+*.mov
+*.npy
+*.npz
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+data/raw/
+data/landmarks/
+
+# ---------- Large model checkpoints (keep only the small final model) ----------
+*.ckpt
+checkpoints/
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
