@@ -219,7 +219,7 @@ _To be added after Week 2 (baseline) and Week 3 (deep models and unknown-sign de
 | Eman Muzammil | f2024cs038 | Eman-Muzammil | |
 | Rida Fatima | f2024cs045 | ridaf7861-coder | |
 | Hamna Aftab | f2024cs033 | hamnaaftabch-ctrl | |
-| Fatima Khan | f2024cs010 | | |
+| Fatima Khan | f2024cs010 | fatimakhan_221 | |
 
 ---
 
