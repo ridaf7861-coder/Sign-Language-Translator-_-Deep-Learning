@@ -9,14 +9,14 @@ Add a new entry every time something is decided or a model is trained.
 
 | Item | Value |
 |------|-------|
-| Kaggle dataset path | |
-| JSON metadata file | |
-| Video folder | |
-| Total words in JSON | |
-| Total video entries in JSON | |
-| Videos actually available | |
-| Videos missing | |
-| Unique signers | |
+| Kaggle dataset path |/kaggle/input/datasets/risangbaskoro/wlasl-processed |
+| JSON metadata file |WLASL_v0.3.json |
+| Video folder |videos/ |
+| Total words in JSON |2,000 |
+| Total video entries in JSON |21,083 |
+| Videos actually available |11,980 |
+| Videos missing |9,103 (43.2%), matches missing.txt exactly |
+| Unique signers |119 in total, 78 with available videos |
 
 ## 2. Vocabulary decisions (filled in Phase 1)
 
