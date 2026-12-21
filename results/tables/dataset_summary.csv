@@ -1,0 +1,4 @@
+group,words,entries_in_json,videos_available,min_per_word,median_per_word,max_per_word,words_below_min,missing_pct,signers,test,train,val
+known,100,2038,1013,5,10.0,16,0,50.3,64,100,748,165
+unknown_val,100,1623,858,5,8.5,13,0,47.1,62,81,623,154
+unknown_test,100,1456,789,5,8.0,11,0,45.8,61,136,526,127
