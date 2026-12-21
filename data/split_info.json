@@ -1,0 +1,28 @@
+{
+ "created_from": "/kaggle/input/datasets/risangbaskoro/wlasl-processed",
+ "seed": 42,
+ "n_trials": 300,
+ "rules": {
+  "MIN_VIDEOS": 5,
+  "MIN_SIGNERS": 3,
+  "MIN_TRAIN_PER_WORD": 2,
+  "SI_TARGET": {
+   "train": 0.72,
+   "val": 0.14,
+   "test": 0.14
+  }
+ },
+ "removed_words": [],
+ "best_partition": {
+  "words_low_train": 0.0,
+  "test_word_coverage": 0.87,
+  "val_word_coverage": 0.7,
+  "train_frac": 0.725,
+  "val_frac": 0.139,
+  "test_frac": 0.136,
+  "penalty": 0.2983,
+  "trial": 27.0
+ },
+ "rows": 2660,
+ "splits_csv_md5": "5b4409e11c830b49fd20adcfa1fbc966"
+}
