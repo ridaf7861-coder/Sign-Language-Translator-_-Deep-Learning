@@ -1,26 +1,13 @@
-# Core data handling
+# Versions used in the Kaggle runs (Phases 1-8)
 numpy
 pandas
-
-# Video reading and landmark extraction
 opencv-python
-mediapipe
-
-# Machine learning
+mediapipe==0.10.32
 scikit-learn
-torch
-
-# Graphs
+tensorflow==2.21.0
+keras==3.13.2
 matplotlib
 seaborn
-
-# Progress bars in long loops
 tqdm
-
-# Web app (Week 4)
-gradio
-
-# Text-to-speech (Week 4)
-gTTS
-
-# Exact versions will be pinned in Week 2, after we check what works on Kaggle.
+# Web app (see app/requirements.txt for the Space)
+gradio==6.34.0
