@@ -3,9 +3,7 @@
 Deep Learning Lab project · AI335L / CS455L · NASTP Institute of Information Technology (NIIT), Lahore ·
 Instructor: M. Haseeb
 
-A web app that recognises **American Sign Language (ASL) words** from a short webcam clip, shows the word as
-**text**, reads it out as **speech**, and answers **"Unknown sign"** when the sign does not look like one of
-the 100 words it was trained on.
+
 
 **Live demo:** <https://huggingface.co/spaces/Rida-Bella/Sign_Language_Translator>
 
