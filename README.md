@@ -32,10 +32,6 @@ the 100 words it was trained on.
 
 ## Problem
 
-Deaf and speech-impaired people rely on ASL, which most hearing people cannot understand. Recent sign language
-translators (2024–2026) mostly recognise letters or small custom vocabularies, are tested on signers seen during
-training, and always output a known word, even for a sign they were never taught. This project builds a
-word-level ASL recogniser that is **tested on unseen signers** and can **reject unknown signs** instead of guessing.
 
 ---
 
