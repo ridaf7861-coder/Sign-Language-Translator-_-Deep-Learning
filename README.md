@@ -15,7 +15,17 @@ the 100 words it was trained on.
 ---
 
 ## Features
-
+| # | Feature | Status |
+|---|---------|--------|
+| 1 | Recognise isolated ASL words (WLASL100) from a webcam clip or uploaded video | Done |
+| 2 | Track hands and upper body with MediaPipe (Tasks API) | Done |
+| 3 | Show the recognised word as text, with the top-5 words | Done |
+| 4 | Answer "Unknown sign" when the energy score is below a threshold τ (open-set recognition) | Done (weak, see results) |
+| 5 | Read the result aloud (espeak-ng) | Done |
+| 6 | Evaluate on signers never seen in training (signer-independent split) | Done |
+| 7 | Web app on Hugging Face Spaces (Gradio) | Done |
+| 8 | Continuous live streaming (no record/stop) | Future work |
+| 9 | Speech-to-sign | Future work |
 
 
 ---
