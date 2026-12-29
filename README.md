@@ -246,4 +246,8 @@ Import each notebook with **File → Import Notebook**, add the inputs, then **S
 
 ## References
 
+The full list of 18 papers (2024–2026) and the literature table are in the project proposal (`reports/`).
+Main dataset reference:
 
+D. Li, C. Rodriguez, X. Yu, and H. Li, "Word-level deep sign language recognition from video:
+A new large-scale dataset and methods comparison," in *Proc. IEEE WACV*, 2020, pp. 1459–1469.
