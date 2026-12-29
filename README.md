@@ -240,7 +240,7 @@ Import each notebook with **File → Import Notebook**, add the inputs, then **S
 | Eman Muzammil | f2024cs038 | [Eman-Muzammil](https://github.com/Eman-Muzammil) |
 | Rida Fatima | f2024cs045 | [ridaf7861-coder](https://github.com/ridaf7861-coder) |
 | Hamna Aftab | f2024cs033 | [hamnaaftabch-ctrl](https://github.com/hamnaaftabch-ctrl) |
-| Fatima Khan | f2024cs010 | |
+| Fatima Khan | f2024cs010 | [fatimakhan_221](https://github.com/fatima221flip) |
 
 ---
 
