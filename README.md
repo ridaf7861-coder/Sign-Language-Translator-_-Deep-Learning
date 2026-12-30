@@ -16,7 +16,6 @@ the 100 words it was trained on.
 
 ## Features
 | # | Feature | Status |
-|---|---------|--------|
 | 1 | Recognise isolated ASL words (WLASL100) from a webcam clip or uploaded video | Done |
 | 2 | Track hands and upper body with MediaPipe (Tasks API) | Done |
 | 3 | Show the recognised word as text, with the top-5 words | Done |
