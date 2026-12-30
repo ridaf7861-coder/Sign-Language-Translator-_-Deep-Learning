@@ -213,24 +213,7 @@ when the energy score is below τ → word read aloud.
 
 ---
 
-## How to run (Kaggle)
 
-Import each notebook with **File → Import Notebook**, add the inputs, then **Save Version → Save & Run All
-(Commit)**. Each notebook reads the saved outputs of earlier ones (**+ Add Input → Your Work → Notebooks**).
-
-| Notebook | Inputs | Accelerator | Time |
-|----------|--------|-------------|------|
-| 01_explore | `wlasl-processed` | None | minutes |
-| 02_make_splits | `wlasl-processed` | None | < 1 min |
-| 03_extract_landmarks | `wlasl-processed`, 02 | None (Internet on) | ~2 h |
-| 04_baseline_rf | 03 | None | minutes |
-| 05_train_models | 03 | None or GPU | ~1.5 h on CPU |
-| 05b_final_model | 03, 05 | None | ~10 min |
-| 06_open_set | 03, 05b | None | minutes |
-| 07_evaluate | 03, 04, 05, 05b, 06 | None | minutes |
-| 08_export_app | `wlasl-processed`, 03, 05b, 06, 07 | None (Internet on) | ~15 min |
-
----
 
 ## Team
 
